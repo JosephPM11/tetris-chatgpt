@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tetris — Proyecto</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>TETRIS</h1>
+      <p class="subtitle">Escribe tu nombre, juega y guarda tu puntaje</p>
+    </header>
+
+    <!-- Canvas del tablero (10 × 20 celdas) -->
+    <section class="game-area">
+      <canvas id="board" width="300" height="600" aria-label="Tablero de Tetris"></canvas>
+
+      <aside class="controls">
+        <label for="player">Jugador</label>
+        <input id="player" name="player" type="text" maxlength="30" placeholder="Tu nombre" />
+
+        <div class="buttons">
+          <button id="saveBtn" type="button">Guardar puntaje</button>
+          <button id="refresh" type="button">Actualizar ranking</button>
+        </div>
+
+        <div class="info">
+          <p>Controles:</p>
+          <ul>
+            <li>← → : mover</li>
+            <li>↓ : acelerar</li>
+            <li>↑ : rotar</li>
+            <li>Espacio : hard drop</li>
+            <li>P : pausa</li>
+            <li>R : reinicio</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Ranking (se llenará desde el backend) -->
+    <section class="ranking-section">
+      <h2>Ranking (Top 20)</h2>
+      <div id="ranking" aria-live="polite"></div>
+    </section>
+
+    <!-- Mensajes / Game Over -->
+    <div id="messages" class="messages" role="status" aria-live="assertive"></div>
+
+    <!-- Script principal: contiene toda la lógica del juego -->
+    <script src="script.js" defer></script>
+  </main>
+</body>
+</html>

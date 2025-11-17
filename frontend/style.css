@@ -1,0 +1,115 @@
+/* === Estilos generales === */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #111;
+  color: #eee;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  width: 100%;
+}
+
+/* === Títulos === */
+h1 {
+  text-align: center;
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+.subtitle {
+  text-align: center;
+  margin-top: 5px;
+  color: #aaa;
+}
+
+/* === Área del juego === */
+.game-area {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 25px 0;
+}
+
+#board {
+  background: #000;
+  border: 3px solid #444;
+}
+
+/* === Panel lateral === */
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 230px;
+}
+
+.controls label {
+  font-size: 1rem;
+  margin-bottom: -5px;
+}
+
+#player {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #666;
+  background: #222;
+  color: #fff;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+  background: #333;
+  color: #fff;
+}
+
+button:hover {
+  background: #555;
+}
+
+.info {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.info ul {
+  padding-left: 20px;
+}
+
+/* === Ranking === */
+.ranking-section {
+  margin-top: 30px;
+}
+
+#ranking {
+  padding: 10px;
+  background: #1a1a1a;
+  border-radius: 6px;
+  border: 1px solid #333;
+  min-height: 80px;
+}
+
+/* === Mensajes === */
+.messages {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 1.1rem;
+  color: #ff4444;
+  min-height: 25px;
+}
